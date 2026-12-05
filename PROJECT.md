@@ -26,4 +26,4 @@
 4. Implement and test in a restricted environment; then prepare launch.
 
 ## Collaboration
-Owner approves product, design and security decisions. ChatGPT maintains requirements and reviews; Codex implements approved issues, records evidence and submits changes for review. GitHub is the shared record, not an automatic deployment trigger.
+Owner approves product, design and security decisions. Work directly with WordPress through authorized tools when available; Codex is optional. GitHub is the versioned backup of custom source code, design assets that are safe to store, and project documentation. After meaningful tested changes, commit the corresponding source and record the deployment version, tests and rollback instructions. Never store credentials, live database exports or user uploads in GitHub. Keep production database and media backups separately in protected storage. GitHub is not an automatic deployment trigger.
