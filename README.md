@@ -9,6 +9,6 @@ A Latvian-language social network where pets are the public-facing protagonists 
 - Photos only; video is shared by external links.
 - No paid components for the MVP.
 
-See [PROJECT.md](PROJECT.md) for requirements and [AGENTS.md](AGENTS.md) for contributor instructions. Track implementation tasks in GitHub Issues.
+See [PROJECT.md](PROJECT.md) for requirements and [AGENTS.md](AGENTS.md) for contributor instructions. GitHub is the versioned backup of custom code and documentation, not a required task handoff system.
 
 This repository contains project documentation and custom source code only. Never commit credentials, user data, production database exports or WordPress configuration files.
